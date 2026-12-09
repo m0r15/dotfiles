@@ -8,7 +8,7 @@
 
 Install and Update dotfiles
 ```sh
-sh -c "$(curl -fsLS get.chezmoi.io)" -- init --apply git@github.com:$GITHUB_USERNAME/dotfiles.git
+curl -fsSL https://raw.githubusercontent.com/m0r15/dotfiles/main/install.sh | sh -s -- m0r15/dotfiles
 ```
 
 
